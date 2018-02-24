@@ -1,6 +1,4 @@
-1)Login Page with [ username, password] fields and [login] button-using Ionic
-
-Created a new application in Brackets and added html files for Login and Registration User validation is done.
+Used Brackets and Ionic for Login and Registration.User validations are done
 
 Login and Registration home page
 
