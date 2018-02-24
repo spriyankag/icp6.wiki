@@ -1,1 +1,1 @@
-Welcome to the icp6 wiki!
+Created login and registration pages using brackets and ionic command prompt.
